@@ -23,7 +23,7 @@ COMMUNICATION MECHANISM:
 
 * programaremos en el overlay (otro workspace): crear directorio donde quiera, crear un directorio "src". Lo compilas con: ```colcon build```.  Se crean ciertos ficheros y, para activar el este overlay en el .bashrc hay que introducir el setup.bash que se encuenta en install.
 
-* source ~/introrob_ws/install/setup.bash (~ --> /home/alumnos/carlosnj...)
+* source ~/introrob_ws/install/setup.bash ( virgulilla --> /home/alumnos/carlosnj...)
 
 * hacer un git clone de https://github.com/fmrico/book_ros2 en el src
 
