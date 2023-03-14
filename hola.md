@@ -17,6 +17,7 @@ PASOS PUBLISHING (/cmd_vel --> velocidad):
 * ros2 topic info /commands/sounds (sacado del anterior comando)
 * ros2 interface show "Type: (sacado del anterior comando)"
 * ros2 topic pub /commands/sounds (por defecto se publica a 1Hz --> con el parámetro --once [1 vez], -r 10 [10Hz])
+* ros2 topic echo "/commands/sounds(sacado del topic list)" (para ver como publica otro topic)
 
 CMD_VEL:
 * todos y cada uno de los robots se mueven de la misma manera (geometry_msgs/msg/Twist)
