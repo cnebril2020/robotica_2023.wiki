@@ -32,6 +32,7 @@ ACTIVAR PERMISOS:
 * sudo adduser <usuario (lo miras con id)> dialout (grupo al que quieres pertenecer)
 * cd /etc/udev/rules.d --> sudp cp ~/ros_ws/src/ThirdParty/kobuki_ftdi/60-kobuki.rules .
 * reinicias el ordenador
+* ros2 launch ir_robots kobuki.launch.py
 
 
 
