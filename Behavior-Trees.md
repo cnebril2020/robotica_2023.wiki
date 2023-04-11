@@ -11,3 +11,7 @@ Los 3 estados que puede devolver un nodo:
 3. Running
 
 Memoria compartida entre nodos: "blackboard" donde un nodo escribe y otro lee. 
+
+Tabla de nodos de control:
+
+<a href='https://postimg.cc/305DDcSh' target='_blank'><img src='https://i.postimg.cc/Kj47CXt1/Captura-de-pantalla-2023-04-11-a-las-9-36-16.png' border='0' alt='Captura-de-pantalla-2023-04-11-a-las-9-36-16'/></a>
