@@ -22,6 +22,6 @@ BumpAndGo en Behavior Tree:
 2. Necesitamos un sub-árbol que 
 
 
-
+(Erratas bt_bumpgo_main.cpp (br2_bt_bumpgo) )
 
 
