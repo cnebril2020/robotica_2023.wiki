@@ -12,10 +12,6 @@ Los 3 estados que puede devolver un nodo:
 
 Memoria compartida entre nodos: "blackboard" donde un nodo escribe y otro lee. 
 
-Tabla de nodos de control:
-
-[![Captura-de-pantalla-2023-04-11-a-las-9-36-16.png](https://i.postimg.cc/Kj47CXt1/Captura-de-pantalla-2023-04-11-a-las-9-36-16.png)](https://postimg.cc/305DDcSh)
-
 
 BumpAndGo en Behavior Tree:
 1. Necesitamos una secuencia que compruebe todo el rato que hay un obstáculo. (Reactive Sequence)
