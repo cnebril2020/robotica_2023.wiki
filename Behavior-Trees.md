@@ -28,6 +28,8 @@ APUNTES PRÁCTICA
 2. Control en imagen: detectas unos pixeles y avanzas. Control en espacio: mantener siempre 1 metro con la bola.
 3. rviz2 --> point cloud (imagen en el espacio)
 4. sensor_msg::msg::Image (tipo de mensaje que publica la cámara)
-5. 
+5. Nodo subscriptor a la detección 2D y en función de la posición que haya haces una cosa u otra.
+6. cv::Mat --> tipo de imagen básico en OpenCV
+7. fmrico/book_ros2/br2_tracking/src/br2_tracking --> PIDController.cpp
 
 
