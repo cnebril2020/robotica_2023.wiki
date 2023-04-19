@@ -31,5 +31,19 @@ APUNTES PRÁCTICA
 5. Nodo subscriptor a la detección 2D y en función de la posición que haya haces una cosa u otra.
 6. cv::Mat --> tipo de imagen básico en OpenCV
 7. fmrico/book_ros2/br2_tracking/src/br2_tracking --> PIDController.cpp
+8. Si queremos que se actue a partir de un error específico: min_ref = 0.1 (se actua a partir del 0.1)
+9. min_output = 0.2 --> salida mínima 0.2 (velocidad mínima), capar la salida "std::clamp(-0.8, 0.8, max_output)".
+10. Necesitamos 1 PID por cada control, uno en imagen y otro en espacio.
+11. Ejecutar el nodo de HSV y meter un PID en el BT.
+
+
+EJECUCIÓN
+-------------
+1. Poner en marcha el nodo de HSV
+2. Nodo: pelota o no pelota
+3. Nodo: girar al robot
+4. Nodo: subscribir al nodo de detección y que publique velocidades en función del PID.
+
+
 
 
