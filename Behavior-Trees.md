@@ -22,6 +22,12 @@ BumpAndGo en Behavior Tree:
 2. Necesitamos un sub-árbol que 
 
 
-(Erratas bt_bumpgo_main.cpp (br2_bt_bumpgo) )
+APUNTES PRÁCTICA
+-----------------------------------------
+1. Ser creativo con el comportamiento del robot, añadir funciones sencillas extras.
+2. Control en imagen: detectas unos pixeles y avanzas. Control en espacio: mantener siempre 1 metro con la bola.
+3. rviz2 --> point cloud (imagen en el espacio)
+4. sensor_msg::msg::Image (tipo de mensaje que publica la cámara)
+5. 
 
 
